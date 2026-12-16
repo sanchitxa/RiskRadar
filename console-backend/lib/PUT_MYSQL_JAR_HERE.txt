@@ -1,0 +1,1 @@
+Copy mysql-connector-j-*.jar into this folder (see ../README.md, step 3).
